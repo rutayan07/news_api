@@ -73,13 +73,7 @@ Example endpoint:
 https://saurav.tech/NewsAPI/top-headlines/category/technology/in.json
 ```
 
----
 
-## 📸 Screenshots
-
-*Add your screenshots here*
-
----
 
 ## 🎯 Future Improvements
 
