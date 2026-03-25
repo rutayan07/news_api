@@ -1,20 +1,32 @@
-📰 News API Dashboard
+# 📰 News API Dashboard
 
-A modern React-based News Dashboard that fetches and displays the latest news across multiple categories in a clean, responsive UI.
+> A modern React-based News Dashboard that fetches and displays the latest news across multiple categories in a clean, responsive UI.
 
-✨ Features
-🏠 Dashboard View – Aggregated latest news from all categories
-🧭 Category Navigation – Browse news by category (Business, Tech, Sports, etc.)
-⚡ Fast & Responsive – Built with React + Tailwind CSS
-🔄 Real-time News Fetching – Uses external News API endpoints
-📱 Fully Responsive Design – Works on mobile, tablet, and desktop
-🎯 Clean UI/UX – Minimal and user-friendly layout
-🛠️ Tech Stack
-⚛️ React
-🎨 Tailwind CSS
-🔀 React Router
-🌐 News API
-📂 Project Structure
+---
+
+## ✨ Features
+
+* 🏠 **Dashboard View** – Aggregated latest news from all categories
+* 🧭 **Category Navigation** – Browse news by category (Business, Tech, Sports, etc.)
+* ⚡ **Fast & Responsive** – Built with React + Tailwind CSS
+* 🔄 **Real-time News Fetching** – Uses external News API endpoints
+* 📱 **Fully Responsive Design** – Works on mobile, tablet, and desktop
+* 🎯 **Clean UI/UX** – Minimal and user-friendly layout
+
+---
+
+## 🛠️ Tech Stack
+
+* ⚛️ React
+* 🎨 Tailwind CSS
+* 🔀 React Router
+* 🌐 News API
+
+---
+
+## 📂 Project Structure
+
+```
 news_api/
 │── public/
 │── src/
@@ -24,54 +36,86 @@ news_api/
 │   ├── main.jsx
 │── package.json
 │── README.md
-🚀 Getting Started
-1️⃣ Clone the repository
+```
+
+---
+
+## 🚀 Getting Started
+
+### 1️⃣ Clone the repository
+
+```bash
 git clone https://github.com/rutayan07/news_api.git
 cd news_api
-2️⃣ Install dependencies
+```
+
+### 2️⃣ Install dependencies
+
+```bash
 npm install
-3️⃣ Run the development server
+```
+
+### 3️⃣ Run the development server
+
+```bash
 npm run dev
-4️⃣ Open in browser
-http://localhost:5173
-🌍 API Usage
+```
+
+---
+
+## 🌍 API Usage
 
 This project uses a public News API endpoint that provides categorized news data.
 
 Example endpoint:
 
+```
 https://saurav.tech/NewsAPI/top-headlines/category/technology/in.json
+```
 
-According to the API design, it provides:
+---
 
-Top headlines by category
-News from multiple sources
-JSON formatted responses
+## 📸 Screenshots
 
+*Add your screenshots here*
 
-🎯 Future Improvements
-🔍 Search functionality
-🌙 Dark mode
-❤️ Bookmark/save articles
-📊 Trending news section
-🔔 Notifications
-🤝 Contributing
+---
+
+## 🎯 Future Improvements
+
+* 🔍 Search functionality
+* 🌙 Dark mode
+* ❤️ Bookmark/save articles
+* 📊 Trending news section
+* 🔔 Notifications
+
+---
+
+## 🤝 Contributing
 
 Contributions are welcome!
 
-Fork the repo
-Create a new branch
-Make your changes
-Submit a PR
-📄 License
+1. Fork the repo
+2. Create a new branch
+3. Make your changes
+4. Submit a PR
+
+---
+
+## 📄 License
 
 This project is licensed under the MIT License.
 
-💡 Author
+---
 
-Rutayan
+## 💡 Author
 
-GitHub: https://github.com/rutayan07
-⭐ Support
+**Rutayan**
+
+* GitHub: https://github.com/rutayan07
+
+---
+
+## ⭐ Support
 
 If you like this project, don’t forget to ⭐ the repo!
